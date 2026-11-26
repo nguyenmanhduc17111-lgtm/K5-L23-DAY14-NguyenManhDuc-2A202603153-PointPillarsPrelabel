@@ -1,0 +1,3 @@
+file,job_id,canvas_clicks,shortcut_keys,median_click_gap_ms,mean_click_dist_px,keyboard_ratio,active_span_s,top_keys
+tele_s01f31.json,31,23,8,1408,188,0.26,60,Delete×7 F12×1
+tele_s01f57.json,31,130,22,1111,204,0.14,221,Delete×9 q×7 Ctrl+c×2 Ctrl+v×2 Ctrl+z×1

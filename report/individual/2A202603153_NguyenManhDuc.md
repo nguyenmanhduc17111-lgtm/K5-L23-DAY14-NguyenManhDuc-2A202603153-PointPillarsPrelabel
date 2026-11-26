@@ -36,7 +36,7 @@
 ![so sánh](../../d14_153/compare/s03f40.jpg)
 
 - `scripts/pp_compare.py` báo giảm 19% công sửa trên tập A. (27.3 -> 22.1)
-- Dự đoán ở mục 1 sai vì min_points chỉ lọc được những hộp có rất ít điểm LiDAR bên trong. Hộp thừa trong tập A của bạn lại nằm đè lên bụi cây, hàng rào, cột hoặc trùng với xe khác. Những vật đó có nhiều điểm, nên tăng min_points từ 0 lên 10 chỉ bớt được 1 hộp phải xóa (61 → 60). score_thr lọc theo độ tự tin của model, và model thường không tự tin với những hộp thừa này. Tăng score_thr lên 0.4 bớt được 39 hộp phải xóa (61 → 22). Cái giá phải trả là một số vật thật cũng bị lọc mất, nên số hộp phải thêm tăng 7 (8 → 15). Tiết kiệm được 39 × 0.3 = 11.7 nhưng tốn thêm 7 × 1.0 = 7.0, nên tổng chi phí vẫn giảm.
+- Dự đoán ở mục 1 sai vì min_points chỉ lọc được những hộp có rất ít điểm LiDAR bên trong. Hộp thừa trong tập A lại nằm đè lên bụi cây, hàng rào, cột hoặc trùng với xe khác. Những vật đó có nhiều điểm, nên tăng min_points từ 0 lên 10 chỉ bớt được 1 hộp phải xóa (61 → 60). score_thr lọc theo độ tự tin của model, và model thường không tự tin với những hộp thừa này. Tăng score_thr lên 0.4 bớt được 39 hộp phải xóa (61 → 22). Cái giá phải trả là một số vật thật cũng bị lọc mất, nên số hộp phải thêm tăng 7 (8 → 15). Tiết kiệm được 39 × 0.3 = 11.7 nhưng tốn thêm 7 × 1.0 = 7.0, nên tổng chi phí vẫn giảm.
 
 
 ## 4. Tập B
@@ -47,7 +47,7 @@ Số đo từ `scripts/pp_prelabel.py --frames d14_153/frames_B.txt --config d14
 |---:|---:|---:|---:|
 | 77 | 18 | 5 | 43.6 |
 
-- Loại box tốn công sửa nhất ở tập B: car
+- Loại box tốn công sửa nhất ở tập B: Cyclist, model luôn nhầm những điểm thấp và gần nhau là cylist nên tốn thời gian để xóa
 
 ## 5. Giới hạn
 
@@ -57,3 +57,35 @@ Số đo từ `scripts/pp_prelabel.py --frames d14_153/frames_B.txt --config d14
 
 - `tools/cvat-pointcolor.user.js`: userscript đổi màu hiển thị point cloud trên CVAT (theo độ cao/intensity) để dễ sửa nhãn. Không đổi tọa độ, không tạo box.
 - Dùng AI (Claude) hỗ trợ chạy lệnh, viết công cụ trên.
+- - `tools/cvat-telemetry-inpage.user.js`: bản bọc script telemetry của lab để chạy trong trang (gọi `__d14Telemetry` từ Console). Không đổi cách ghi log.
+
+
+## 6. Điểm cộng – Hướng 1: đo thao tác sửa nhãn
+
+**Cách làm:** Bật script telemetry (bản `tools/cvat-telemetry-inpage.user.js`, bọc lại `bonus/cvat-telemetry-addon.user.js` để gọi được `__d14Telemetry` trong Console), sửa lại 2 frame của tập B trên CVAT, mỗi frame một phiên, tải log sau mỗi frame. Tính metric bằng `python bonus/telemetry_metrics.py d14_153/telemetry/*.json --csv d14_153/telemetry.csv`.
+
+**Số liệu thao tác:**
+
+| Frame | Click canvas | Phím tắt | Thời gian phiên | Trung vị giữa 2 click | Phím dùng nhiều |
+|---|---:|---:|---:|---:|---|
+| s01f31 | 23 | 8 | 60 s | 1.4 s | Delete ×7 |
+| s01f57 | 130 | 22 | 221 s | 1.1 s | Delete ×9, q ×7, Ctrl+C/V ×2 |
+
+**Đối chiếu với số xóa/thêm/sửa (`pp_prelabel.py --gt`):**
+
+| Frame | Xóa | Thêm | Sửa | Chi phí công thức |
+|---|---:|---:|---:|---:|
+| s01f31 | 6 | 0 | 0 | 1.8 |
+| s01f57 | 6 | 4 | 0 | 5.8 |
+
+**Nhận xét:**
+- s01f31 chỉ có xóa: 6 box mất 60 s và 23 click, tức khoảng **10 s, 4 click cho mỗi box xóa**. Xóa chủ yếu dùng phím Delete.
+- s01f57 cũng xóa 6 box nhưng thêm 4 box. Trừ phần xóa (khoảng 60 s, 23 click), còn khoảng 161 s và 107 click cho 4 box thêm, tức khoảng **40 s, 27 click cho mỗi box thêm**. Thêm box tốn nhiều click vì phải đặt hộp rồi chỉnh kích thước và góc ở các view Top/Side/Front. Phím `q` (khoảng 7 lần) và Ctrl+C/V được dùng khi tạo box mới.
+- Thêm 1 box tốn khoảng **4 lần** thời gian xóa 1 box. Công thức của lab cho tỉ lệ 1.0 / 0.3 ≈ 3.3 lần, nên **trọng số gần đúng, nhưng xóa có thể nên nhẹ hơn một chút (khoảng 0.25)**. Dữ liệu của tôi không có lần sửa box nào nên chưa kiểm được trọng số 0.5 cho sửa.
+
+**Giới hạn:**
+- Chỉ có 2 frame và 1 người sửa, nên đây chỉ là bằng chứng sơ bộ.
+- Đây là lần sửa thứ hai trên cùng frame nên tôi đã quen cảnh, thời gian ngắn hơn lần sửa đầu.
+- Ước lượng thời gian thêm box dựa trên giả định thời gian xóa ở 2 frame như nhau.
+- Số lần bấm Delete (7 và 9) không khớp đúng với 6 box xóa: có thể có lần bấm thừa, hoặc lần sửa thứ hai khác lần đầu một chút.
+- Thời gian phiên bao gồm cả lúc xoay camera và nhìn ảnh, không chỉ thời gian thao tác với box.

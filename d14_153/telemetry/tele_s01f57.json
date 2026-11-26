@@ -1,0 +1,1522 @@
+[
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:28.607Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":763,\"y\":333,\"button\":0,\"dt_ms\":null,\"dist_px\":null,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:29.801Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":768,\"y\":347,\"button\":0,\"dt_ms\":1195,\"dist_px\":14,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:36.831Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":847,\"y\":362,\"button\":0,\"dt_ms\":7030,\"dist_px\":80,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:37.936Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":1043,\"y\":354,\"button\":0,\"dt_ms\":1105,\"dist_px\":197,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:40.927Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":832,\"y\":414,\"button\":0,\"dt_ms\":2991,\"dist_px\":219,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:41.582Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":282,\"y\":498,\"button\":0,\"dt_ms\":656,\"dist_px\":556,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "Delete",
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:42.875Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":null}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:43.331Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":173,\"y\":684,\"button\":0,\"dt_ms\":1748,\"dist_px\":216,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "Delete",
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:44.040Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":1165}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:44.666Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":986,\"y\":229,\"button\":0,\"dt_ms\":1336,\"dist_px\":931,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "Delete",
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:45.071Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":1031}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:45.587Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":976,\"y\":236,\"button\":0,\"dt_ms\":921,\"dist_px\":12,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "Delete",
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:45.847Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":776}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:46.874Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":582,\"y\":392,\"button\":0,\"dt_ms\":1288,\"dist_px\":423,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:49.914Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":1043,\"y\":391,\"button\":0,\"dt_ms\":3039,\"dist_px\":461,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:50.761Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":773,\"y\":242,\"button\":0,\"dt_ms\":847,\"dist_px\":308,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:51.679Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":584,\"y\":181,\"button\":0,\"dt_ms\":918,\"dist_px\":199,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "q",
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:51.983Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":6136}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:52.866Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":552,\"y\":172,\"button\":0,\"dt_ms\":1187,\"dist_px\":33,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "q",
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:53.102Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":1120}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:53.375Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":590,\"y\":167,\"button\":0,\"dt_ms\":510,\"dist_px\":38,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "q",
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:54.149Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":1047}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:54.486Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":593,\"y\":171,\"button\":0,\"dt_ms\":1111,\"dist_px\":6,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "q",
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:54.705Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":556}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:55.656Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":580,\"y\":177,\"button\":0,\"dt_ms\":1170,\"dist_px\":14,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "q",
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:55.905Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":1200}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:56.402Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":584,\"y\":182,\"button\":0,\"dt_ms\":746,\"dist_px\":7,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "Ctrl+c",
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:56.956Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":1052}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:57.649Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":612,\"y\":154,\"button\":0,\"dt_ms\":1247,\"dist_px\":39,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "Ctrl+v",
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:58.037Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":1080}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:58.804Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":611,\"y\":157,\"button\":0,\"dt_ms\":1155,\"dist_px\":2,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:58.963Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":611,\"y\":157,\"button\":0,\"dt_ms\":159,\"dist_px\":0,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:59.491Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":611,\"y\":157,\"button\":0,\"dt_ms\":528,\"dist_px\":0,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:30:59.621Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":611,\"y\":157,\"button\":0,\"dt_ms\":130,\"dist_px\":0,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:00.552Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":782,\"y\":222,\"button\":0,\"dt_ms\":931,\"dist_px\":183,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:01.891Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":624,\"y\":142,\"button\":0,\"dt_ms\":1339,\"dist_px\":177,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:02.308Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":750,\"y\":190,\"button\":0,\"dt_ms\":417,\"dist_px\":134,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:09.137Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":762,\"y\":321,\"button\":0,\"dt_ms\":6829,\"dist_px\":132,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:10.402Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":720,\"y\":433,\"button\":0,\"dt_ms\":1265,\"dist_px\":120,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:13.234Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":321,\"y\":904,\"button\":0,\"dt_ms\":2832,\"dist_px\":617,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:17.820Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":720,\"y\":426,\"button\":0,\"dt_ms\":4586,\"dist_px\":623,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:18.897Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":812,\"y\":952,\"button\":0,\"dt_ms\":1077,\"dist_px\":535,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:20.600Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":832,\"y\":468,\"button\":0,\"dt_ms\":1703,\"dist_px\":485,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:21.491Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":762,\"y\":448,\"button\":0,\"dt_ms\":891,\"dist_px\":73,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:21.629Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":762,\"y\":448,\"button\":0,\"dt_ms\":138,\"dist_px\":0,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:23.992Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":792,\"y\":559,\"button\":0,\"dt_ms\":2363,\"dist_px\":115,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:24.805Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":769,\"y\":939,\"button\":0,\"dt_ms\":813,\"dist_px\":381,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:25.646Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":812,\"y\":967,\"button\":0,\"dt_ms\":842,\"dist_px\":51,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:28.601Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":763,\"y\":541,\"button\":0,\"dt_ms\":2955,\"dist_px\":428,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:30.372Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":709,\"y\":491,\"button\":0,\"dt_ms\":1772,\"dist_px\":74,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:32.019Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":362,\"y\":863,\"button\":0,\"dt_ms\":1646,\"dist_px\":509,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "Ctrl+z",
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:33.773Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":35737}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:34.873Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":361,\"y\":859,\"button\":0,\"dt_ms\":2854,\"dist_px\":5,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:36.941Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":760,\"y\":599,\"button\":0,\"dt_ms\":2068,\"dist_px\":476,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:38.502Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":733,\"y\":406,\"button\":0,\"dt_ms\":1561,\"dist_px\":195,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:40.223Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":379,\"y\":860,\"button\":0,\"dt_ms\":1721,\"dist_px\":576,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:41.691Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":749,\"y\":482,\"button\":0,\"dt_ms\":1468,\"dist_px\":529,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "q",
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:41.956Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":8182}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:42.477Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":561,\"y\":539,\"button\":0,\"dt_ms\":786,\"dist_px\":196,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:43.282Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":608,\"y\":502,\"button\":0,\"dt_ms\":805,\"dist_px\":59,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:43.993Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":710,\"y\":167,\"button\":0,\"dt_ms\":711,\"dist_px\":351,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "Delete",
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:45.170Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":3214}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:46.413Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":312,\"y\":198,\"button\":0,\"dt_ms\":2420,\"dist_px\":399,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:46.707Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":306,\"y\":201,\"button\":0,\"dt_ms\":294,\"dist_px\":7,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:47.042Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":301,\"y\":204,\"button\":0,\"dt_ms\":335,\"dist_px\":6,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "Delete",
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:47.408Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":2238}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:47.945Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":198,\"y\":189,\"button\":0,\"dt_ms\":902,\"dist_px\":104,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "Delete",
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:48.232Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":824}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:48.728Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":419,\"y\":571,\"button\":0,\"dt_ms\":784,\"dist_px\":442,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:49.901Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":822,\"y\":622,\"button\":0,\"dt_ms\":1173,\"dist_px\":407,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:31:56.264Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":1619,\"y\":243,\"button\":0,\"dt_ms\":6363,\"dist_px\":882,\"view\":\"cvat-canvas-grid-item\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:04.990Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":567,\"y\":531,\"button\":0,\"dt_ms\":8726,\"dist_px\":1091,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:06.136Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":657,\"y\":603,\"button\":0,\"dt_ms\":1146,\"dist_px\":115,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:06.287Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":657,\"y\":603,\"button\":0,\"dt_ms\":151,\"dist_px\":0,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:06.868Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":774,\"y\":608,\"button\":0,\"dt_ms\":581,\"dist_px\":118,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:07.919Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":782,\"y\":623,\"button\":0,\"dt_ms\":1051,\"dist_px\":17,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:08.650Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":800,\"y\":653,\"button\":0,\"dt_ms\":731,\"dist_px\":35,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:17.339Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":667,\"y\":482,\"button\":0,\"dt_ms\":8689,\"dist_px\":217,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:17.512Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":667,\"y\":482,\"button\":0,\"dt_ms\":173,\"dist_px\":0,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:17.972Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":667,\"y\":482,\"button\":0,\"dt_ms\":460,\"dist_px\":0,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:18.102Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":667,\"y\":482,\"button\":0,\"dt_ms\":130,\"dist_px\":0,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:18.566Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":667,\"y\":482,\"button\":0,\"dt_ms\":464,\"dist_px\":0,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:18.705Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":667,\"y\":482,\"button\":0,\"dt_ms\":139,\"dist_px\":0,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:19.582Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":667,\"y\":482,\"button\":0,\"dt_ms\":877,\"dist_px\":0,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:19.753Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":667,\"y\":482,\"button\":0,\"dt_ms\":171,\"dist_px\":0,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:21.622Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":258,\"y\":910,\"button\":0,\"dt_ms\":1869,\"dist_px\":592,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:24.098Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":261,\"y\":923,\"button\":0,\"dt_ms\":2475,\"dist_px\":14,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:24.548Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":262,\"y\":926,\"button\":0,\"dt_ms\":451,\"dist_px\":2,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:24.970Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":262,\"y\":932,\"button\":0,\"dt_ms\":421,\"dist_px\":7,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:25.477Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":261,\"y\":933,\"button\":0,\"dt_ms\":507,\"dist_px\":2,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:26.010Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":264,\"y\":941,\"button\":0,\"dt_ms\":533,\"dist_px\":8,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:26.810Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":889,\"y\":533,\"button\":0,\"dt_ms\":800,\"dist_px\":746,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:27.883Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":819,\"y\":482,\"button\":0,\"dt_ms\":1073,\"dist_px\":87,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:28.821Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":624,\"y\":250,\"button\":0,\"dt_ms\":938,\"dist_px\":303,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:29.498Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":283,\"y\":912,\"button\":0,\"dt_ms\":677,\"dist_px\":745,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:30.031Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":280,\"y\":948,\"button\":0,\"dt_ms\":533,\"dist_px\":36,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:32.405Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":263,\"y\":838,\"button\":0,\"dt_ms\":2374,\"dist_px\":111,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:35.414Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":734,\"y\":906,\"button\":0,\"dt_ms\":3008,\"dist_px\":476,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:35.774Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":726,\"y\":908,\"button\":0,\"dt_ms\":360,\"dist_px\":9,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:36.109Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":726,\"y\":901,\"button\":0,\"dt_ms\":335,\"dist_px\":7,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:36.441Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":726,\"y\":907,\"button\":0,\"dt_ms\":333,\"dist_px\":6,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:36.778Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":733,\"y\":916,\"button\":0,\"dt_ms\":337,\"dist_px\":12,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:37.171Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":737,\"y\":923,\"button\":0,\"dt_ms\":393,\"dist_px\":8,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:37.621Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":734,\"y\":914,\"button\":0,\"dt_ms\":450,\"dist_px\":9,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:40.844Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":752,\"y\":954,\"button\":0,\"dt_ms\":3223,\"dist_px\":44,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:44.297Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":266,\"y\":837,\"button\":0,\"dt_ms\":3453,\"dist_px\":501,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:46.654Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":684,\"y\":506,\"button\":0,\"dt_ms\":2356,\"dist_px\":534,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:47.419Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":476,\"y\":374,\"button\":0,\"dt_ms\":765,\"dist_px\":247,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:47.566Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":476,\"y\":373,\"button\":0,\"dt_ms\":148,\"dist_px\":1,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:48.277Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":943,\"y\":431,\"button\":0,\"dt_ms\":710,\"dist_px\":471,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:50.146Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":633,\"y\":408,\"button\":0,\"dt_ms\":1870,\"dist_px\":311,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:51.354Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":737,\"y\":954,\"button\":0,\"dt_ms\":1207,\"dist_px\":556,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:53.215Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":681,\"y\":957,\"button\":0,\"dt_ms\":1861,\"dist_px\":56,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:54.875Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":1047,\"y\":951,\"button\":0,\"dt_ms\":1660,\"dist_px\":366,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:56.289Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":1099,\"y\":951,\"button\":0,\"dt_ms\":1415,\"dist_px\":52,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:32:58.436Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":299,\"y\":942,\"button\":0,\"dt_ms\":2147,\"dist_px\":800,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:00.838Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":232,\"y\":876,\"button\":0,\"dt_ms\":2401,\"dist_px\":94,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:03.063Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":294,\"y\":932,\"button\":0,\"dt_ms\":2225,\"dist_px\":84,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:04.206Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":826,\"y\":670,\"button\":0,\"dt_ms\":1143,\"dist_px\":592,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:05.278Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":646,\"y\":442,\"button\":0,\"dt_ms\":1073,\"dist_px\":290,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "Ctrl+c",
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:06.254Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":78022}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:07.004Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":731,\"y\":537,\"button\":0,\"dt_ms\":1726,\"dist_px\":127,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "Ctrl+v",
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:08.171Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":1916}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:10.340Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":638,\"y\":467,\"button\":0,\"dt_ms\":3336,\"dist_px\":117,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:10.492Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":638,\"y\":467,\"button\":0,\"dt_ms\":152,\"dist_px\":0,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:19.770Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":641,\"y\":426,\"button\":0,\"dt_ms\":9278,\"dist_px\":41,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "q",
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:20.188Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":12017}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:21.131Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":638,\"y\":480,\"button\":0,\"dt_ms\":1361,\"dist_px\":55,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:22.630Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":638,\"y\":480,\"button\":0,\"dt_ms\":1499,\"dist_px\":0,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:22.782Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":637,\"y\":480,\"button\":0,\"dt_ms\":152,\"dist_px\":1,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:23.512Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":789,\"y\":479,\"button\":0,\"dt_ms\":730,\"dist_px\":152,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:24.859Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":641,\"y\":479,\"button\":0,\"dt_ms\":1347,\"dist_px\":148,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "Delete",
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:27.309Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":7122}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:28.220Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":719,\"y\":447,\"button\":0,\"dt_ms\":3362,\"dist_px\":84,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:29.181Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":760,\"y\":492,\"button\":0,\"dt_ms\":961,\"dist_px\":61,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:30.298Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":760,\"y\":498,\"button\":0,\"dt_ms\":1117,\"dist_px\":6,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:38.013Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":623,\"y\":526,\"button\":0,\"dt_ms\":7715,\"dist_px\":139,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:38.980Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":623,\"y\":553,\"button\":0,\"dt_ms\":967,\"dist_px\":28,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:40.602Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":781,\"y\":651,\"button\":0,\"dt_ms\":1622,\"dist_px\":186,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:42.093Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":347,\"y\":566,\"button\":0,\"dt_ms\":1491,\"dist_px\":443,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:42.253Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":347,\"y\":566,\"button\":0,\"dt_ms\":161,\"dist_px\":0,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:43.604Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":744,\"y\":613,\"button\":0,\"dt_ms\":1351,\"dist_px\":401,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:44.537Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":639,\"y\":537,\"button\":0,\"dt_ms\":933,\"dist_px\":130,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:45.249Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":618,\"y\":554,\"button\":0,\"dt_ms\":712,\"dist_px\":28,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:45.373Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":618,\"y\":554,\"button\":0,\"dt_ms\":124,\"dist_px\":0,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:46.574Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":264,\"y\":834,\"button\":0,\"dt_ms\":1202,\"dist_px\":451,\"view\":\"cvat-canvas3d-fullsize\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:47.799Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":792,\"y\":579,\"button\":0,\"dt_ms\":1225,\"dist_px\":586,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:48.659Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":812,\"y\":503,\"button\":0,\"dt_ms\":859,\"dist_px\":78,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:50.947Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":617,\"y\":438,\"button\":0,\"dt_ms\":2289,\"dist_px\":206,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "Delete",
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:52.359Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":25050}"
+ },
+ {
+  "scope": "click:element",
+  "obj_name": "canvas-click",
+  "obj_val": null,
+  "source": "client",
+  "timestamp": "2026-11-26T15:33:52.974Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"x\":540,\"y\":498,\"button\":0,\"dt_ms\":2027,\"dist_px\":97,\"view\":\"cvat-canvas-container\"}"
+ },
+ {
+  "scope": "debug:info",
+  "obj_name": "keydown",
+  "obj_val": "F12",
+  "source": "client",
+  "timestamp": "2026-11-26T15:34:10.022Z",
+  "task_id": 31,
+  "job_id": 31,
+  "payload": "{\"dt_ms\":17662}"
+ }
+]
