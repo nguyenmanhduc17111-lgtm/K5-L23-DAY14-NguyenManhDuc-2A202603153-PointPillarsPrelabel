@@ -56,8 +56,9 @@ Số đo từ `scripts/pp_prelabel.py --frames d14_153/frames_B.txt --config d14
 ## Công cụ đã dùng
 
 - `tools/cvat-pointcolor.user.js`: userscript đổi màu hiển thị point cloud trên CVAT (theo độ cao/intensity) để dễ sửa nhãn. Không đổi tọa độ, không tạo box.
-- Dùng AI (Claude) hỗ trợ chạy lệnh, viết công cụ trên.
-- - `tools/cvat-telemetry-inpage.user.js`: bản bọc script telemetry của lab để chạy trong trang (gọi `__d14Telemetry` từ Console). Không đổi cách ghi log.
+- `tools/cvat-telemetry-inpage.user.js`: bản bọc script telemetry của lab để chạy trong trang (gọi `__d14Telemetry` từ Console). Không đổi cách ghi log.
+- Dùng AI (Claude) hỗ trợ chạy lệnh, viết các tool, commit lên github.
+
 
 
 ## 6. Điểm cộng – Hướng 1: đo thao tác sửa nhãn
